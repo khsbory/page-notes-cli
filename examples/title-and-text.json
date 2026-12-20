@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "0.1.0",
+  "name": "Title and text",
+  "behavior": "create",
+  "noteNameFormat": "{{title}}",
+  "noteContentFormat": "{{content}}\n\nSource: {{url}}",
+  "path": "Web Clips",
+  "properties": [],
+  "triggers": []
+}

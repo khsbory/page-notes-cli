@@ -1,0 +1,28 @@
+{
+  "name": "page-notes-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dayjs": "1.11.13",
+    "defuddle": "0.19.13",
+    "dompurify": "3.4.12",
+    "ipaddr.js": "2.2.0",
+    "knap": "0.6.0",
+    "linkedom": "0.18.12",
+    "lz-string": "1.5.0",
+    "markdown-it": "15.1.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "description": "Extract the main content of a public web page to Markdown."
+}

@@ -1,0 +1,4 @@
+* text=auto
+*.mjs text eol=lf
+*.json text eol=lf
+THIRD-PARTY-NOTICES.txt text eol=lf -whitespace
